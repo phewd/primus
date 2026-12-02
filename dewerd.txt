@@ -21,3 +21,8 @@ Step 4: Keep them in sync
     git add ., git commit -m "message", then git push.
     To pull changes made on GitHub or another machine: git pull.
 
+and look this here is a line that I added on github
+and for some reason i imagined my terminal to be NOT
+on the same computer, even though it is; but
+this nonsense can be helpful at some point, methinks.
+
