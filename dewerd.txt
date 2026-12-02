@@ -1,0 +1,10 @@
+
+ > well, I suppose we were wearing listening devices. You could call them hear devices -- And wigs!
+
+git status
+
+git add file (stage a specific file)
+
+git add . (stage all changes in current directory tree)
+
+
