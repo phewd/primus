@@ -26,3 +26,4 @@ and for some reason i imagined my terminal to be NOT
 on the same computer, even though it is; but
 this nonsense can be helpful at some point, methinks.
 
+[here i'm gonna test the detection of differences before pulling]
