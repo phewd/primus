@@ -9,10 +9,8 @@ git add . (stage all changes in current directory tree)
 
 git commit -m "message here" (cuz nano or pico or wtvtf was confusing)
 
-ssh-keygen -t ed25519 -C phewd@pm.me
-
 git remote add origin git@github.com:phewd/primus.git
-git branch -M main
+git branch -M main (unless global setting has em all as "main")
 git push -u origin main
 
 Step 4: Keep them in sync
