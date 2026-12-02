@@ -8,3 +8,9 @@ git add file (stage a specific file)
 git add . (stage all changes in current directory tree)
 
 git commit -m "message here" (cuz nano or pico or wtvtf was confusing)
+
+ssh-keygen -t ed25519 -C phewd@pm.me
+
+git remote add origin git@github.com:phewd/primus.git
+git branch -M main
+git push -u origin main
