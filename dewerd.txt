@@ -14,3 +14,10 @@ ssh-keygen -t ed25519 -C phewd@pm.me
 git remote add origin git@github.com:phewd/primus.git
 git branch -M main
 git push -u origin main
+
+Step 4: Keep them in sync
+
+    After making changes locally: 
+    git add ., git commit -m "message", then git push.
+    To pull changes made on GitHub or another machine: git pull.
+
